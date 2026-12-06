@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Karakter Wajah</string>
+
+    <!-- Navigation -->
+    <string name="nav_scan">Scan AI</string>
+    <string name="nav_fisiognomi">Fisiognomi</string>
+    <string name="nav_etika">Validitas &amp; Etika</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_hero_badge">AI &amp; EMOTION AI EDUKASI</string>
+    <string name="scan_hero_title">Pemindai Karakter &amp; Ekspresi Siswa</string>
+    <string name="scan_hero_subtitle">Petakan geometri wajah (mata, hidung, mulut, dahi) dan ekspresi sesaat siswa sebagai indikator awal pendekatan guru.</string>
+    <string name="scan_student_name_label">Inisial / Nama Siswa (Opsional)</string>
+    <string name="scan_student_name_hint">Contoh: Siswa A / Kelas 5B</string>
+    <string name="scan_context_label">Konteks Pengamatan</string>
+    <string name="scan_pick_photo">Pilih Foto</string>
+    <string name="scan_take_photo">Kamera</string>
+    <string name="scan_analyze_button">Analisis Karakter Wajah</string>
+    <string name="scan_reanalyze_button">Analisis Ulang</string>
+    <string name="scan_clear_button">Reset</string>
+    <string name="scan_empty_title">Belum Ada Foto Dipilih</string>
+    <string name="scan_empty_body">Pilih foto wajah siswa yang menghadap ke depan dengan pencahayaan cukup atau ambil foto langsung menggunakan kamera.</string>
+    <string name="scan_loading_title">Memetakan Geometri &amp; Ekspresi…</string>
+    <string name="scan_loading_subtitle">Menganalisis bentuk wajah, proporsi mata, hidung, mulut, dahi, serta indikator psiko-emosional sesaat.</string>
+    <string name="scan_camera_permission_denied">Izin kamera ditolak. Anda tetap dapat memilih foto dari galeri melalui Pemilih Foto.</string>
+    <string name="scan_no_face_title">Wajah Tidak Terdeteksi Jelas</string>
+    <string name="scan_result_badge">INDIKATOR AWAL NON-KLINIS</string>
+    <string name="scan_proportions_title">Pemetaan Proporsi &amp; Geometri Wajah</string>
+    <string name="scan_emotion_title">Deteksi Emotion AI (Kondisi Sesaat)</string>
+    <string name="scan_dimensions_title">Dimensi Psikologis Awal</string>
+    <string name="scan_traits_title">Kecenderungan Sifat Dasar</string>
+    <string name="scan_approach_title">Saran Pendekatan Guru di Kelas</string>
+    <string name="scan_history_title">Riwayat Pengamatan Sesi Ini</string>
+    <string name="scan_history_clear">Bersihkan</string>
+
+    <!-- Physiognomy Screen -->
+    <string name="fisio_title">Panduan Fisiognomi Manual</string>
+    <string name="fisio_subtitle">Kenali 5 bentuk dasar wajah siswa secara langsung tanpa aplikasi, disertai referensi platform AI &amp; Emotion AI.</string>
+    <string name="fisio_shapes_section">5 Bentuk Dasar Wajah Siswa</string>
+    <string name="fisio_manual_wizard_title">Asisten Klasifikasi Manual Cepat</string>
+    <string name="fisio_manual_wizard_subtitle">Cocokkan ciri fisik yang terlihat di kelas untuk memperoleh perkiraan kecenderungan sifat awal.</string>
+    <string name="fisio_platforms_title">Teknologi &amp; Platform AI Pembaca Wajah</string>
+    <string name="fisio_universal_emotions_title">6 Ekspresi Universal (Emotion AI)</string>
+
+    <!-- Validity & Ethics Screen -->
+    <string name="etika_title">Validitas Ilmiah &amp; Catatan Etis</string>
+    <string name="etika_subtitle">Membedakan indikator awal fisiognomi/ekspresi sesaat dengan asesmen psikologi resmi sekolah.</string>
+    <string name="etika_table_title">Perbandingan Akurasi &amp; Validitas</string>
+    <string name="etika_warning_title">Catatan Etis Penting untuk Guru &amp; Konselor</string>
+    <string name="etika_warning_body">Hasil pemindaian wajah berbasis AI maupun fisiognomi hanya bersifat indikator awal, pengamatan luar, atau sarana keakraban interpersonal (just for fun). Untuk memetakan gaya belajar, potensi akademik, rapor, atau konseling resmi, tetap gunakan tes psikometri standar sekolah seperti DISC, MBTI, TPA, atau Tes Minat Bakat.</string>
+    <string name="etika_quiz_title">Refleksi Kasus Pengamatan Kelas</string>
+</resources>
